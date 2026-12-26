@@ -2,7 +2,7 @@
 gksu/gksudo alternative for debian based distros, nothing fancy
 # Installation
 ```
-git clone git@github.com:st4s1k/gsudo.git &&
+git clone https://github.com/st4s1k/gsudo.git &&
 cd gsudo &&
 chmod +x gsudo_installer &&
 bash ./gsudo_installer
